@@ -1,0 +1,28 @@
+{
+  "descricao": "Normas federais mais usadas em auditoria de software. O catálogo é um ponto de partida, não a lista completa do que se aplica a um projeto.",
+  "normas": [
+    {"alias": "cf", "nome": "Constituição Federal de 1988", "tema": "direitos fundamentais", "caminho": "constituicao.md"},
+    {"alias": "lgpd", "nome": "Lei 13.709/2018 - Lei Geral de Proteção de Dados", "tema": "privacidade dados pessoais", "caminho": "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md"},
+    {"alias": "mci", "nome": "Lei 12.965/2014 - Marco Civil da Internet", "tema": "internet logs privacidade", "caminho": "federal/leis-ordinarias/2014/lei-12965-2014-04-23.md"},
+    {"alias": "mci-decreto", "nome": "Decreto 8.771/2016 - regulamento do Marco Civil", "tema": "internet logs segurança", "caminho": "federal/decretos/2016/dec-8771-2016-05-11.md"},
+    {"alias": "cdc", "nome": "Lei 8.078/1990 - Código de Defesa do Consumidor", "tema": "consumidor contratos", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11.md"},
+    {"alias": "ecommerce", "nome": "Decreto 7.962/2013 - comércio eletrônico", "tema": "consumidor loja checkout", "caminho": "federal/decretos/2013/dec-7962-2013-03-15.md"},
+    {"alias": "sac", "nome": "Decreto 11.034/2022 - atendimento ao consumidor (SAC)", "tema": "consumidor atendimento setores regulados", "caminho": "federal/decretos/2022/dec-11034-2022-04-05.md"},
+    {"alias": "cc", "nome": "Lei 10.406/2002 - Código Civil", "tema": "contratos responsabilidade", "caminho": "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md"},
+    {"alias": "eca", "nome": "Lei 8.069/1990 - Estatuto da Criança e do Adolescente", "tema": "menores", "caminho": "federal/leis-ordinarias/1990/lei-8069-1990-07-13.md"},
+    {"alias": "eca-digital", "nome": "Lei 15.211/2025 - proteção de crianças e adolescentes em ambientes digitais", "tema": "menores idade jogos redes", "caminho": "federal/leis-ordinarias/2025/lei-15211-2025-09-17.md"},
+    {"alias": "games", "nome": "Lei 14.852/2024 - marco legal dos jogos eletrônicos", "tema": "jogos menores", "caminho": "federal/leis-ordinarias/2024/lei-14852-2024-05-03.md"},
+    {"alias": "software", "nome": "Lei 9.609/1998 - Lei do Software (INCOMPLETA no acervo: só retificação; usar https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)", "tema": "software licença propriedade intelectual", "caminho": "federal/leis-ordinarias/1998/lei-9609-1998-02-19.md"},
+    {"alias": "autoral", "nome": "Lei 9.610/1998 - Direitos Autorais", "tema": "conteúdo licença propriedade intelectual", "caminho": "federal/leis-ordinarias/1998/lei-9610-1998-02-19.md"},
+    {"alias": "marcas", "nome": "Lei 9.279/1996 - Propriedade Industrial", "tema": "marca patente propriedade intelectual", "caminho": "federal/leis-ordinarias/1996/lei-9279-1996-05-14.md"},
+    {"alias": "cp", "nome": "Decreto-Lei 2.848/1940 - Código Penal", "tema": "crimes informáticos invasão", "caminho": "federal/decretos-lei/1940/del-2848-1940-12-07.md"},
+    {"alias": "interceptacao", "nome": "Lei 9.296/1996 - interceptação de comunicações", "tema": "interceptação monitoramento", "caminho": "federal/leis-ordinarias/1996/lei-9296-1996-07-24.md"},
+    {"alias": "lbi", "nome": "Lei 13.146/2015 - Lei Brasileira de Inclusão", "tema": "acessibilidade", "caminho": "federal/leis-ordinarias/2015/lei-13146-2015-07-06.md"},
+    {"alias": "assinatura", "nome": "Lei 14.063/2020 - assinaturas eletrônicas", "tema": "assinatura governo", "caminho": "federal/leis-ordinarias/2020/lei-14063-2020-09-23.md"},
+    {"alias": "cripto", "nome": "Lei 14.478/2022 - ativos virtuais", "tema": "cripto pagamentos", "caminho": "federal/leis-ordinarias/2022/lei-14478-2022-12-21.md"},
+    {"alias": "apostas", "nome": "Lei 14.790/2023 - apostas de quota fixa (INCOMPLETA no acervo: sem os artigos; usar https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm)", "tema": "apostas sorteio jogos", "caminho": "federal/leis-ordinarias/2023/lei-14790-2023-12-29.md"},
+    {"alias": "anticorrupcao", "nome": "Lei 12.846/2013 - Anticorrupção", "tema": "empresa governo", "caminho": "federal/leis-ordinarias/2013/lei-12846-2013-08-01.md"},
+    {"alias": "clt", "nome": "Decreto-Lei 5.452/1943 - CLT", "tema": "trabalho ponto empregados", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01.md"},
+    {"alias": "simples", "nome": "Lei Complementar 123/2006 - microempresa e Simples Nacional", "tema": "empresa tributos", "caminho": "federal/leis-complementares/2006/lcp-123-2006-12-14.md"}
+  ]
+}
